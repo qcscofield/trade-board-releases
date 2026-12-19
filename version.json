@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.31",
-  "notes": "关闭双指缩放，页面尺寸固定\n· 双指捏合、双击都不再放大或缩小页面\n· 竖向滚动、图表拖十字线照旧\n· 修掉误触放大后卡片溢出、图表坐标错位的毛病",
+  "versionCode": 32,
+  "versionName": "1.0.32",
+  "notes": "仓库迁到 Gitee，升级不再依赖 GitHub\n· 检查更新改走 gitee.com 直链，国内不用翻墙也能收到新版本\n· 升级包下载同样走 Gitee raw\n· 固定页面尺寸：双指捏合、双击都不再缩放（延续 1.0.31）",
   "force": false,
   "apkUrl": "https://gitee.com/cangyunpoyue/trade-board-releases/raw/main/trade-board.apk"
 }
