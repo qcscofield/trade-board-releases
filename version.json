@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.14",
+  "versionCode": 22,
+  "versionName": "1.0.22",
   "notes": "同步 PC 端最新改动：\n· 移除妖股复盘/沙盘与开屏 K 线重演，恢复常规启动\n· 保留页头应用图标、下拉去箭头、滚动自动收起下拉等修复\n· 含应用内自动升级",
   "force": false,
   "apkUrl": "https://cdn.jsdelivr.net/gh/qcscofield/trade-board-releases@main/trade-board.apk"
