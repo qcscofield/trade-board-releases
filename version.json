@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.5",
   "notes": "新增：应用内自动升级（发现新版本可一键下载安装）\n修复：板块监控、今昨比分时断档、息屏后台提醒等问题",
   "force": false,
   "apkUrl": "https://cdn.jsdelivr.net/gh/qcscofield/trade-board-releases@main/trade-board.apk"
