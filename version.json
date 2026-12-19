@@ -3,5 +3,5 @@
   "versionName": "1.0.31",
   "notes": "关闭双指缩放，页面尺寸固定\n· 双指捏合、双击都不再放大或缩小页面\n· 竖向滚动、图表拖十字线照旧\n· 修掉误触放大后卡片溢出、图表坐标错位的毛病",
   "force": false,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/qcscofield/trade-board-releases@main/trade-board.apk"
+  "apkUrl": "https://gitee.com/cangyunpoyue/trade-board-releases/raw/main/trade-board.apk"
 }
