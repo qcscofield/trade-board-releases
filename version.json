@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.29",
-  "notes": "桌面图标换成交易看板 K 线图标，彻底去掉白底白边\n· 采用自适应图标，各形状遮罩都铺满底色\n· 旧系统用不透明满幅图标兜底\n· 含应用内自动升级",
+  "versionCode": 30,
+  "versionName": "1.0.30",
+  "notes": "安卓端排版修复\n· 板块监控工具条改成两行四格：刷新 / 涨停提醒在第一行，涨停·跌停 / 二级行业在第二行\n· 板块名占一行，涨停家数落到第二行居中\n· 涨停小卡的「创 / 科 / 京」标签缩小，长股票名不再溢出\n· ETF 表每行四边完整描边、左右留空隙、表头居中、长名称自动缩字",
   "force": false,
   "apkUrl": "https://cdn.jsdelivr.net/gh/qcscofield/trade-board-releases@main/trade-board.apk"
 }
